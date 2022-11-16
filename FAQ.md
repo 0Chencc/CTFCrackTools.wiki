@@ -8,7 +8,10 @@
 java -jar CTFCrackTools.jar --add-opens java.base/java.lang=ALL-UNNAMED
 ```
 ## 无法使用插件
-由于上一个问题的报错，同时考虑到可能并不是所有的用户都会使用插件这个功能，于是我在4.0.7以及之后的版本中都将Jython放到了并非强制性启动的功能。即便Jython创建失败也可以正常使用功能。如果需要插件功能，可以使用以下命令。
+由于上一个问题的报错，同时考虑到可能并不是所有的用户都会使用插件这个功能，于是我在4.0.7以及之后的版本中都将Jython放到了并非强制性启动的功能。
+即便Jython创建失败也可以正常使用功能。
+如果需要插件功能，可以使用以下命令。
 ```shell
 java -jar CTFCrackTools.jar --add-opens java.base/java.lang=ALL-UNNAMED
 ```
+如果使用上述命令仍然无法使用插件功能，请留意命令行中的报错信息，并且将信息提交到issue。谢谢
