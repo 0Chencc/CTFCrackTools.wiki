@@ -1,1 +1,1 @@
-林晨于2017年编写 [https://0chencc.github.io/](https://0chencc.github.io/)
+林晨编写
